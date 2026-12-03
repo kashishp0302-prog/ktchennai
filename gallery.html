@@ -1,210 +1,240 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Gallery | Khushboo Traders</title>
-
-<meta name="description"
-content="Explore premium quality spices, dry fruits, seeds, makhana and hing available at Khushboo Traders, Chennai.">
-
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Khushboo Traders</title>
+    <meta name="description" content="Explore premium quality spices, dry fruits, seeds, makhana and hing available at Khushboo Traders, Chennai.">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
 <header>
+    <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Khushboo Traders Logo" class="header-logo">
+        <div>
+            <h1>Khushboo Traders</h1>
+            <span>Spices • Dry Fruits • Nuts • Seeds</span>
+        </div>
+    </a>
 
-<div class="brand">
-
-    <img src="images/logo.png"
-         alt="Khushboo Traders Logo"
-         class="header-logo">
-
-    <div>
-        <h1>Khushboo Traders</h1>
-        <span>Spices • Dry Fruits • Nuts • Seeds</span>
+    <div class="nav-wrap">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="enquiry.html" class="nav-cta">Enquire</a>
+        </nav>
+        <button class="basket-trigger" aria-label="Open Quote Basket">
+            🧺 <span class="basket-label">Quote</span> <span class="basket-count">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
     </div>
-
-</div>
-
-<nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="products.html">Products</a>
-    <a href="gallery.html">Gallery</a>
-    <a href="contact.html">Contact</a>
-</nav>
-
 </header>
 
-<section class="about-preview">
-
-<h1>Our Product Gallery</h1>
-
-<p>
-    Explore our premium collection of spices, dry fruits,
-    seeds, makhana and asafoetida.
-</p>
-
+<section class="page-hero">
+    <div class="container reveal">
+        <span class="eyebrow">Visual Showcase</span>
+        <h1>Our Product Gallery</h1>
+        <p>Hover over any product to experience its 3D depth, or click to view up close and enquire.</p>
+        <div class="gold-divider"></div>
+    </div>
 </section>
 
-<div class="filter-buttons">
+<section class="section">
+    <div class="container">
+        <div class="gallery-controls reveal">
+            <div class="search-box">
+                <input type="text" id="gallerySearch" placeholder="Search Jeera, Almonds, Makhana, Hing...">
+            </div>
 
-<button class="filter-btn active" onclick="filterProducts('all')">
-    All Products
-</button>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="spices">Spices</button>
+                <button class="filter-btn" data-category="dryfruits">Dry Fruits</button>
+                <button class="filter-btn" data-category="seeds">Seeds</button>
+                <button class="filter-btn" data-category="makhana">Makhana</button>
+                <button class="filter-btn" data-category="hing">Hing</button>
+            </div>
+        </div>
 
-<button class="filter-btn" onclick="filterProducts('spices')">
-    Spices
-</button>
+        <div class="gallery-grid reveal">
+            <div class="tilt-card gallery-item spices" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Spices</span>
+                    <img src="images/spices/Jeera.png" alt="Jeera" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Jeera</h3>
+                    <div class="card-actions">
+                        <a href="enquiry.html?product=Jeera" class="btn btn-sm">Enquire Now</a>
+                        <button class="btn-outline btn-sm" data-add-basket="Jeera">+ Basket</button>
+                    </div>
+                </div>
+            </div>
 
-<button class="filter-btn" onclick="filterProducts('dryfruits')">
-    Dry Fruits
-</button>
+            <div class="tilt-card gallery-item spices" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Spices</span>
+                    <img src="images/spices/cloves.png" alt="Cloves" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Cloves</h3>
+                    <div class="card-actions">
+                        <a href="enquiry.html?product=Cloves" class="btn btn-sm">Enquire Now</a>
+                        <button class="btn-outline btn-sm" data-add-basket="Cloves">+ Basket</button>
+                    </div>
+                </div>
+            </div>
 
-<button class="filter-btn" onclick="filterProducts('seeds')">
-    Seeds
-</button>
+            <div class="tilt-card gallery-item spices" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Spices</span>
+                    <img src="images/spices/pepper.png" alt="Black Pepper" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Black Pepper</h3>
+                    <div class="card-actions">
+                        <a href="enquiry.html?product=Black%20Pepper" class="btn btn-sm">Enquire Now</a>
+                        <button class="btn-outline btn-sm" data-add-basket="Black Pepper">+ Basket</button>
+                    </div>
+                </div>
+            </div>
 
-<button class="filter-btn" onclick="filterProducts('makhana')">
-    Makhana
-</button>
+            <div class="tilt-card gallery-item dryfruits" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Dry Fruits</span>
+                    <img src="images/dryfruits/Almonds.png" alt="Almonds" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Almonds</h3>
+                    <div class="card-actions">
+                        <a href="enquiry.html?product=Almonds" class="btn btn-sm">Enquire Now</a>
+                        <button class="btn-outline btn-sm" data-add-basket="Almonds">+ Basket</button>
+                    </div>
+                </div>
+            </div>
 
-<button class="filter-btn" onclick="filterProducts('hing')">
-    Hing
-</button>
+            <div class="tilt-card gallery-item seeds" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Seeds</span>
+                    <img src="images/seeds/Pumpkin Seeds.png" alt="Pumpkin Seeds" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Pumpkin Seeds</h3>
+                    <div class="card-actions">
+                        <a href="enquiry.html?product=Pumpkin%20Seeds" class="btn btn-sm">Enquire Now</a>
+                        <button class="btn-outline btn-sm" data-add-basket="Pumpkin Seeds">+ Basket</button>
+                    </div>
+                </div>
+            </div>
 
-</div>
+            <div class="tilt-card gallery-item seeds" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Seeds</span>
+                    <img src="images/seeds/Watermelon Seeds.png" alt="Watermelon Seeds" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Watermelon Seeds</h3>
+                    <div class="card-actions">
+                        <a href="enquiry.html?product=Watermelon%20Seeds" class="btn btn-sm">Enquire Now</a>
+                        <button class="btn-outline btn-sm" data-add-basket="Watermelon Seeds">+ Basket</button>
+                    </div>
+                </div>
+            </div>
 
-<div class="gallery">
+            <div class="tilt-card gallery-item makhana" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Makhana</span>
+                    <img src="images/makhana/Phool Makhana.png" alt="Phool Makhana" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Phool Makhana</h3>
+                    <div class="card-actions">
+                        <a href="enquiry.html?product=Phool%20Makhana" class="btn btn-sm">Enquire Now</a>
+                        <button class="btn-outline btn-sm" data-add-basket="Phool Makhana">+ Basket</button>
+                    </div>
+                </div>
+            </div>
 
-<div class="gallery-item spices">
-    <img src="images/spices/Jeera.png" alt="Jeera">
-    <h3>Jeera</h3>
-    <a href="enquiry.html" class="btn">Enquire Now</a>
-</div>
+            <div class="tilt-card gallery-item hing" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Hing</span>
+                    <img src="images/hing/Asafoetida.png" alt="Asafoetida" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Asafoetida</h3>
+                    <div class="card-actions">
+                        <a href="enquiry.html?product=Asafoetida" class="btn btn-sm">Enquire Now</a>
+                        <button class="btn-outline btn-sm" data-add-basket="Asafoetida">+ Basket</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
-<div class="gallery-item spices">
-    <img src="images/spices/cloves.png" alt="Cloves">
-    <h3>Cloves</h3>
-    <a href="enquiry.html" class="btn">Enquire Now</a>
-</div>
-
-<div class="gallery-item spices">
-    <img src="images/spices/pepper.png" alt="Black Pepper">
-    <h3>Black Pepper</h3>
-    <a href="enquiry.html" class="btn">Enquire Now</a>
-</div>
-
-<div class="gallery-item dryfruits">
-    <img src="images/dryfruits/Almonds.png" alt="Almonds">
-    <h3>Almonds</h3>
-    <a href="enquiry.html" class="btn">Enquire Now</a>
-</div>
-
-<div class="gallery-item seeds">
-    <img src="images/seeds/Pumpkin Seeds.png" alt="Pumpkin Seeds">
-    <h3>Pumpkin Seeds</h3>
-    <a href="enquiry.html" class="btn">Enquire Now</a>
-</div>
-
-<div class="gallery-item seeds">
-    <img src="images/seeds/Watermelon Seeds.png" alt="Watermelon Seeds">
-    <h3>Watermelon Seeds</h3>
-    <a href="enquiry.html" class="btn">Enquire Now</a>
-</div>
-
-<div class="gallery-item makhana">
-    <img src="images/makhana/Phool Makhana.png" alt="Phool Makhana">
-    <h3>Phool Makhana</h3>
-    <a href="enquiry.html" class="btn">Enquire Now</a>
-</div>
-
-<div class="gallery-item hing">
-    <img src="images/hing/Asafoetida.png" alt="Asafoetida">
-    <h3>Asafoetida</h3>
-    <a href="enquiry.html" class="btn">Enquire Now</a>
-</div>
-
+<!-- Image Zoom Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-card">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close Preview">✕</button>
+        <div class="lightbox-stage">
+            <img id="lightboxImg" class="lightbox-img" src="" alt="">
+        </div>
+        <div class="lightbox-info">
+            <h3 id="lightboxTitle" style="font-size: 1.85rem; color: var(--champagne);"></h3>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                <a id="lightboxWa" href="#" target="_blank" class="btn btn-sm">WhatsApp Order</a>
+                <a id="lightboxEnq" href="enquiry.html" class="btn-outline btn-sm">Request Quote</a>
+            </div>
+        </div>
+    </div>
 </div>
 
 <footer>
-
-<p><strong>Khushboo Traders</strong></p>
-
-<p>
-    51 Strotten Muthia Mudali Street<br>
-    Sowcarpet, Chennai - 600001
-</p>
-
-<p>
-    📞 8056273648 | 9380912499
-</p>
-
-<p>
-    📧 khushbootraders3648@gmail.com
-</p>
-
-<p>
-    📸 Instagram:
-    <a href="https://www.instagram.com/ktchennai" target="_blank">
-        @ktchennai
-    </a>
-</p>
-
-<p>
-    © 2026 @Khushboo Traders. Crafted by Raj Jain 8056273648
-
-</p>
-
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <h3>Khushboo Traders</h3>
+            <p style="color: var(--muted); max-width: 340px;">
+                Wholesale &amp; retail purveyors of premium spices, dry fruits, nuts, seeds,
+                makhana, and authentic hing from the heart of Sowcarpet, Chennai.
+            </p>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="enquiry.html">Product Enquiry</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-col">
+            <h4>Visit &amp; Connect</h4>
+            <p>51 Strotten Muthia Mudali Street,<br>Sowcarpet, Chennai - 600001</p>
+            <a href="tel:+918056273648">📞 8056273648</a>
+            <a href="mailto:khushbootraders3648@gmail.com">📧 khushbootraders3648@gmail.com</a>
+            <a href="https://www.instagram.com/ktchennai" target="_blank">📸 @ktchennai</a>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2026 Khushboo Traders. Crafted by Raj Jain 8056273648.</div>
 </footer>
 
-<a href="https://wa.me/918056273648" class="whatsapp-float">
-    💬
+<a href="https://wa.me/918056273648" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    💬 <span>WhatsApp Us</span>
 </a>
+<button id="backToTop" class="back-to-top" aria-label="Back to Top">↑</button>
 
-<script>
-
-function filterProducts(category){
-
-    let products = document.querySelectorAll('.gallery-item');
-
-    products.forEach(product => {
-
-        if(category === 'all'){
-            product.style.display = 'block';
-        }
-
-        else if(product.classList.contains(category)){
-            product.style.display = 'block';
-        }
-
-        else{
-            product.style.display = 'none';
-        }
-
-    });
-
-}
-
-document.querySelectorAll('.filter-btn').forEach(btn => {
-
-    btn.addEventListener('click', function(){
-
-        document.querySelectorAll('.filter-btn').forEach(b =>
-            b.classList.remove('active'));
-
-        this.classList.add('active');
-
-    });
-
-});
-
-</script>
-
+<script src="js/main.js"></script>
 </body>
 </html>

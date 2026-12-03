@@ -1,114 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Product Enquiry | Khushboo Traders</title>
-
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Enquiry | Khushboo Traders</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
 <header>
-
-    <div class="brand">
-
-        <img src="images/logo.png"
-             alt="Khushboo Traders Logo"
-             class="header-logo">
-
+    <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Khushboo Traders Logo" class="header-logo">
         <div>
             <h1>Khushboo Traders</h1>
             <span>Spices • Dry Fruits • Nuts • Seeds</span>
         </div>
+    </a>
 
+    <div class="nav-wrap">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="enquiry.html" class="nav-cta">Enquire</a>
+        </nav>
+        <button class="basket-trigger" aria-label="Open Quote Basket">
+            🧺 <span class="basket-label">Quote</span> <span class="basket-count">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
     </div>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="products.html">Products</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
 </header>
 
-<section class="about-preview">
-
-    <h1>Product Enquiry</h1>
-
-    <p>
-        Send us your enquiry and we will contact you shortly.
-    </p>
-
+<section class="page-hero">
+    <div class="container reveal">
+        <span class="eyebrow">Direct Concierge</span>
+        <h1>Product Enquiry</h1>
+        <p>Send us your enquiry and we will contact you shortly with our best pricing.</p>
+        <div class="gold-divider"></div>
+    </div>
 </section>
 
-<div class="contact-container">
+<section class="section">
+    <div class="container reveal">
+        <div class="form-wrap">
+            <form action="https://formsubmit.co/khushbootraders3648@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="New Website Enquiry - Khushboo Traders">
+                <input type="hidden" name="_template" value="table">
 
-    <div class="contact-card">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nameInput">Your Name *</label>
+                        <input id="nameInput" type="text" name="Name" placeholder="Full Name / Business Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobileInput">Mobile Number *</label>
+                        <input id="mobileInput" type="tel" name="Mobile" placeholder="+91 XXXXX XXXXX" required>
+                    </div>
+                </div>
 
-        <h2>Enquiry Form</h2>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="productInput">Product Name *</label>
+                        <input id="productInput" type="text" name="Product" placeholder="e.g., Almonds, Jeera, Makhana" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="qtyInput">Required Quantity</label>
+                        <input id="qtyInput" type="text" name="Quantity" placeholder="e.g., 5 kg, 25 kg, Wholesale">
+                    </div>
+                </div>
 
-        <form action="https://formsubmit.co/khushbootraders3648@gmail.com"
-              method="POST">
+                <div class="form-group">
+                    <label for="msgInput">Your Message</label>
+                    <textarea id="msgInput" name="Message" rows="5" placeholder="Mention grade preference, delivery city, or any questions..."></textarea>
+                </div>
 
-            <input type="text"
-                   name="Name"
-                   placeholder="Your Name"
-                   required>
-
-            <br><br>
-
-            <input type="tel"
-                   name="Mobile"
-                   placeholder="Mobile Number"
-                   required>
-
-            <br><br>
-
-            <input type="text"
-                   name="Product"
-                   placeholder="Product Name"
-                   required>
-
-            <br><br>
-
-            <input type="text"
-                   name="Quantity"
-                   placeholder="Required Quantity">
-
-            <br><br>
-
-            <textarea name="Message"
-                      rows="5"
-                      placeholder="Your Message"></textarea>
-
-            <br><br>
-
-            <button type="submit" class="btn">
-                Send Enquiry
-            </button>
-
-        </form>
-
+                <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                    <button type="submit" class="btn">Send Email Enquiry</button>
+                    <button type="button" id="sendViaWhatsApp" class="btn-outline">Send via WhatsApp Instead</button>
+                </div>
+            </form>
+        </div>
     </div>
-
-</div>
+</section>
 
 <footer>
-
-    <p><strong>Khushboo Traders</strong></p>
-
-    <p>📞 8056273648 | 9380912499</p>
-
-    <p>📧 khushbootraders3648@gmail.com</p>
-    <p>© 2026 @Khushboo Traders. Crafted by Raj Jain 8056273648.</p>
-
-    
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <h3>Khushboo Traders</h3>
+            <p style="color: var(--muted); max-width: 340px;">
+                Wholesale &amp; retail purveyors of premium spices, dry fruits, nuts, seeds,
+                makhana, and authentic hing from the heart of Sowcarpet, Chennai.
+            </p>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="enquiry.html">Product Enquiry</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-col">
+            <h4>Visit &amp; Connect</h4>
+            <p>51 Strotten Muthia Mudali Street,<br>Sowcarpet, Chennai - 600001</p>
+            <a href="tel:+918056273648">📞 8056273648</a>
+            <a href="mailto:khushbootraders3648@gmail.com">📧 khushbootraders3648@gmail.com</a>
+            <a href="https://www.instagram.com/ktchennai" target="_blank">📸 @ktchennai</a>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2026 Khushboo Traders. Crafted by Raj Jain 8056273648.</div>
 </footer>
 
+<a href="https://wa.me/918056273648" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    💬 <span>WhatsApp Us</span>
+</a>
+<button id="backToTop" class="back-to-top" aria-label="Back to Top">↑</button>
+
+<script src="js/main.js"></script>
 </body>
 </html>

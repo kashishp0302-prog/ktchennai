@@ -1,131 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Products - Khushboo Traders</title>
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Khushboo Traders</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
 <header>
-
-    <div class="brand">
-
-        <img src="images/logo.png"
-             alt="Khushboo Traders Logo"
-             class="header-logo">
-
+    <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Khushboo Traders Logo" class="header-logo">
         <div>
             <h1>Khushboo Traders</h1>
-            <span> Spices • Dry Fruits • Nuts • Seeds</span>
+            <span>Spices • Dry Fruits • Nuts • Seeds</span>
         </div>
+    </a>
 
+    <div class="nav-wrap">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="enquiry.html" class="nav-cta">Enquire</a>
+        </nav>
+        <button class="basket-trigger" aria-label="Open Quote Basket">
+            🧺 <span class="basket-label">Quote</span> <span class="basket-count">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
     </div>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="products.html">Products</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
 </header>
-<section class="about-preview">
-    <h1>Our Products</h1>
 
-    <p class="about-intro">
-        Explore our wide range of premium quality spices, dry fruits,
-        nuts, seeds, makhana and asafoetida sourced with care and supplied
-        at competitive wholesale and retail prices.
-    </p>
+<section class="page-hero">
+    <div class="container reveal">
+        <span class="eyebrow">Wholesale &amp; Retail Catalog</span>
+        <h1>Our Products</h1>
+        <p style="max-width: 720px; margin: 0 auto;">
+            Explore our wide range of premium quality spices, dry fruits, nuts, seeds,
+            makhana, and asafoetida sourced with care and supplied at competitive prices.
+        </p>
+        <div class="gold-divider"></div>
+    </div>
 </section>
 
-<section class="products">
+<section class="section">
+    <div class="container reveal">
+        <div class="mode-toggle-wrap">
+            <div class="mode-toggle">
+                <button class="mode-btn active" data-mode="retail">Retail Packs</button>
+                <button class="mode-btn" data-mode="wholesale">Bulk Wholesale</button>
+            </div>
+        </div>
 
-    <div class="card">
-        <h3>🌶️ Spices</h3>
-        <p>
-            Whole spices, ground spices, cloves, black pepper,
-            cumin seeds and more.
-        </p>
-        <a href="https://wa.me/918056273648?text=I%20want%20to%20enquire%20about%20Spices" class="btn">
-            Enquire Now
-        </a>
+        <div class="grid-3">
+            <div class="tilt-card" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Spices</span>
+                    <img src="images/spices/Jeera.png" alt="Spices" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Spices</h3>
+                    <p>Whole spices, ground spices, cloves, black pepper, cumin seeds, and more.</p>
+                    <div class="tag-list">
+                        <span class="tag">Jeera</span>
+                        <span class="tag">Cloves</span>
+                        <span class="tag">Black Pepper</span>
+                    </div>
+                    <div class="pack-note" data-retail="Available in 100g, 250g, 500g &amp; 1kg packs" data-wholesale="Bulk 5kg, 10kg &amp; 25kg wholesale bags">
+                        Available in 100g, 250g, 500g &amp; 1kg packs
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-sm" data-add-basket="Spices">+ Quote Basket</button>
+                        <a href="https://wa.me/918056273648?text=I%20want%20to%20enquire%20about%20Spices" target="_blank" class="btn-outline btn-sm">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tilt-card" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Dry Fruits</span>
+                    <img src="images/dryfruits/Almonds.png" alt="Dry Fruits" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Dry Fruits</h3>
+                    <p>Premium almonds, cashews, pistachios, raisins, and assorted dry fruits.</p>
+                    <div class="tag-list">
+                        <span class="tag">Almonds</span>
+                        <span class="tag">Cashews</span>
+                        <span class="tag">Pistachios</span>
+                        <span class="tag">Raisins</span>
+                    </div>
+                    <div class="pack-note" data-retail="Fresh 250g, 500g &amp; 1kg sealed pouches" data-wholesale="Bulk 10kg cartons &amp; festive trade supply">
+                        Fresh 250g, 500g &amp; 1kg sealed pouches
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-sm" data-add-basket="Dry Fruits">+ Quote Basket</button>
+                        <a href="https://wa.me/918056273648?text=I%20want%20to%20enquire%20about%20Dry%20Fruits" target="_blank" class="btn-outline btn-sm">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tilt-card" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Seeds</span>
+                    <img src="images/seeds/Pumpkin Seeds.png" alt="Seeds" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Seeds</h3>
+                    <p>Pumpkin seeds, watermelon seeds, chia seeds, and other healthy seeds.</p>
+                    <div class="tag-list">
+                        <span class="tag">Pumpkin</span>
+                        <span class="tag">Watermelon</span>
+                        <span class="tag">Chia Seeds</span>
+                    </div>
+                    <div class="pack-note" data-retail="Clean 250g, 500g &amp; 1kg health packs" data-wholesale="Bulk 5kg, 10kg &amp; 25kg trade sacks">
+                        Clean 250g, 500g &amp; 1kg health packs
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-sm" data-add-basket="Seeds">+ Quote Basket</button>
+                        <a href="https://wa.me/918056273648?text=I%20want%20to%20enquire%20about%20Seeds" target="_blank" class="btn-outline btn-sm">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tilt-card" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Makhana</span>
+                    <img src="images/makhana/Phool Makhana.png" alt="Phool Makhana" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Makhana</h3>
+                    <p>Fresh and crunchy premium quality Phool Makhana for retail and wholesale supply.</p>
+                    <div class="tag-list">
+                        <span class="tag">Phool Makhana</span>
+                        <span class="tag">Jumbo Grade</span>
+                    </div>
+                    <div class="pack-note" data-retail="Crisp 250g &amp; 500g retail packs" data-wholesale="Bulk 5kg &amp; 10kg graded wholesale bags">
+                        Crisp 250g &amp; 500g retail packs
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-sm" data-add-basket="Phool Makhana">+ Quote Basket</button>
+                        <a href="https://wa.me/918056273648?text=I%20want%20to%20enquire%20about%20Makhana" target="_blank" class="btn-outline btn-sm">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tilt-card" data-tilt>
+                <div class="card-glare"></div>
+                <div class="product-3d-stage">
+                    <span class="stage-badge">Hing</span>
+                    <img src="images/hing/Asafoetida.png" alt="Asafoetida Hing" class="product-3d-img" loading="lazy">
+                </div>
+                <div class="tilt-content">
+                    <h3>Asafoetida (Hing)</h3>
+                    <p>Strong aroma and authentic taste asafoetida for cooking and seasoning.</p>
+                    <div class="tag-list">
+                        <span class="tag">Authentic Hing</span>
+                        <span class="tag">Strong Aroma</span>
+                    </div>
+                    <div class="pack-note" data-retail="Airtight 50g, 100g &amp; 250g jars" data-wholesale="Bulk commercial &amp; restaurant packs">
+                        Airtight 50g, 100g &amp; 250g jars
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-sm" data-add-basket="Asafoetida (Hing)">+ Quote Basket</button>
+                        <a href="enquiry.html?product=Asafoetida%20(Hing)" class="btn-outline btn-sm">Send Enquiry</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tilt-card" data-tilt style="background: linear-gradient(145deg, rgba(201,161,69,0.16), rgba(14,12,9,0.96)); border-color: var(--gold-border-strong);">
+                <div class="card-glare"></div>
+                <div class="tilt-content" style="justify-content: center;">
+                    <div class="card-icon">📦</div>
+                    <h3>Custom &amp; Bulk Orders</h3>
+                    <p>Need wholesale rates for retailers, restaurants, catering, or festive assortments across India? Get a tailored quote directly from Sowcarpet.</p>
+                    <div class="card-actions" style="margin-top: 16px;">
+                        <a href="enquiry.html?product=Bulk%20Wholesale%20Order" class="btn btn-sm">Request Wholesale Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
-
-    <div class="card">
-        <h3>🥜 Dry Fruits</h3>
-        <p>
-            Premium almonds, cashews, pistachios, raisins
-            and assorted dry fruits.
-        </p>
-        <a href="https://wa.me/918056273648?text=I%20want%20to%20enquire%20about%20Dry%20Fruits" class="btn">
-            Enquire Now
-        </a>
-    </div>
-
-    <div class="card">
-        <h3>🌱 Seeds</h3>
-        <p>
-            Pumpkin seeds, watermelon seeds, chia seeds
-            and other healthy seeds.
-        </p>
-        <a href="https://wa.me/918056273648?text=I%20want%20to%20enquire%20about%20Seeds" class="btn">
-            Enquire Now
-        </a>
-    </div>
-
-    <div class="card">
-        <h3>🍥 Makhana</h3>
-        <p>
-            Fresh and crunchy premium quality Phool Makhana
-            for retail and wholesale supply.
-        </p>
-        <a href="https://wa.me/918056273648?text=I%20want%20to%20enquire%20about%20Makhana" class="btn">
-            Enquire Now
-        </a>
-    </div>
-
-    <div class="card">
-        <h3>🧂 Asafoetida (Hing)</h3>
-        <p>
-            Strong aroma and authentic taste asafoetida
-            for cooking and seasoning.
-        </p>
-        <a href="https://wa.me/918056273648" class="btn">
-WhatsApp
-</a>
-
-<a href="enquiry.html" class="btn">
-Send Enquiry
-</a>    </div>
-
 </section>
 
 <footer>
-
-    <p><strong>Khushboo Traders</strong></p>
-
-    <p>
-        51 Strotten Muthia Mudali Street,<br>
-        Sowcarpet, Chennai - 600001
-    </p>
-
-    <p>📞 8056273648 | 9380912499</p>
-
-    <p>📧 khushbootraders3648@gmail.com</p>
-
-    <p>
-        📸 Instagram:
-        <a href="https://www.instagram.com/ktchennai" target="_blank">
-            @ktchennai
-        </a>
-    </p>
-
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <h3>Khushboo Traders</h3>
+            <p style="color: var(--muted); max-width: 340px;">
+                Wholesale &amp; retail purveyors of premium spices, dry fruits, nuts, seeds,
+                makhana, and authentic hing from the heart of Sowcarpet, Chennai.
+            </p>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="enquiry.html">Product Enquiry</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-col">
+            <h4>Visit &amp; Connect</h4>
+            <p>51 Strotten Muthia Mudali Street,<br>Sowcarpet, Chennai - 600001</p>
+            <a href="tel:+918056273648">📞 8056273648</a>
+            <a href="mailto:khushbootraders3648@gmail.com">📧 khushbootraders3648@gmail.com</a>
+            <a href="https://www.instagram.com/ktchennai" target="_blank">📸 @ktchennai</a>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2026 Khushboo Traders. Crafted by Raj Jain 8056273648.</div>
 </footer>
 
+<a href="https://wa.me/918056273648" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    💬 <span>WhatsApp Us</span>
+</a>
+<button id="backToTop" class="back-to-top" aria-label="Back to Top">↑</button>
+
+<script src="js/main.js"></script>
 </body>
 </html>
