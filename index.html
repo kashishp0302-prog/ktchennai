@@ -20,6 +20,128 @@
     <meta property="og:image" content="https://www.khushbootraders.in/images/logo.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
+<!-- Khushboo Traders Customer OTP Modal -->
+<div id="kt-otp-modal" class="kt-otp-overlay" aria-hidden="true">
+  <div class="kt-otp-card" role="dialog" aria-labelledby="kt-otp-title">
+    <button type="button" class="kt-otp-close" onclick="closeKtOtpModal()" aria-label="Close">&times;</button>
+    <p class="kt-otp-eyebrow">Khushboo Traders &bull; Chennai</p>
+    <h3 id="kt-otp-title">Get Wholesale &amp; Retail Rates</h3>
+    <p class="kt-otp-sub">Register with a quick free email OTP to receive direct price updates and festive offers.</p>
+
+    <div id="kt-step-1">
+      <input type="text" id="kt-reg-name" class="kt-otp-input" placeholder="Your Full Name" required>
+      <input type="email" id="kt-reg-email" class="kt-otp-input" placeholder="Email Address" required>
+      <input type="tel" id="kt-reg-mobile" class="kt-otp-input" placeholder="10-Digit Mobile / WhatsApp" maxlength="10" required>
+      <button type="button" id="kt-send-btn" class="kt-otp-btn" onclick="ktSendOtp()">Send Free Email OTP</button>
+    </div>
+
+    <div id="kt-step-2" style="display:none; margin-top: 14px;">
+      <input type="text" id="kt-reg-otp" class="kt-otp-input kt-otp-code" placeholder="000000" maxlength="6" inputmode="numeric">
+      <button type="button" id="kt-verify-btn" class="kt-otp-btn" onclick="ktVerifyOtp()">Verify &amp; Join</button>
+    </div>
+
+    <p id="kt-otp-msg" class="kt-otp-msg"></p>
+  </div>
+</div>
+
+<script>
+  const KT_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzsBkFrCdCK9ru5Dv7hXwf6U3YJlkdbAoBTWdPEuneZeXxf0OfhzAxcf5S2C7m33i8U/exec";
+
+  function openKtOtpModal() {
+    const modal = document.getElementById("kt-otp-modal");
+    modal.classList.add("active");
+    modal.setAttribute("aria-hidden", "false");
+  }
+
+  function closeKtOtpModal() {
+    const modal = document.getElementById("kt-otp-modal");
+    modal.classList.remove("active");
+    modal.setAttribute("aria-hidden", "true");
+    sessionStorage.setItem("kt_otp_dismissed", "1");
+  }
+
+  // Close when clicking outside the card
+  document.getElementById("kt-otp-modal").addEventListener("click", function (e) {
+    if (e.target === this) closeKtOtpModal();
+  });
+
+  // Auto-open after 12 seconds if not already verified or dismissed this session
+  window.addEventListener("load", function () {
+    if (!localStorage.getItem("kt_customer_verified") && !sessionStorage.getItem("kt_otp_dismissed")) {
+      setTimeout(openKtOtpModal, 12000);
+    }
+  });
+
+  async function ktSendOtp() {
+    const name = document.getElementById("kt-reg-name").value.trim();
+    const email = document.getElementById("kt-reg-email").value.trim();
+    const mobile = document.getElementById("kt-reg-mobile").value.trim();
+    const msg = document.getElementById("kt-otp-msg");
+    const btn = document.getElementById("kt-send-btn");
+
+    btn.disabled = true;
+    msg.style.color = "#d4af37";
+    msg.textContent = "Sending OTP to your email...";
+
+    try {
+      const res = await fetch(KT_SCRIPT_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ action: "send_otp", name, email, mobile })
+      });
+      const data = await res.json();
+      if (data.status === "sent") {
+        msg.style.color = "#6ee7b7";
+        msg.textContent = data.message;
+        document.getElementById("kt-step-2").style.display = "block";
+      } else {
+        msg.style.color = "#fca5a5";
+        msg.textContent = data.message;
+      }
+    } catch (e) {
+      msg.style.color = "#fca5a5";
+      msg.textContent = "Network error. Please try again.";
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
+  async function ktVerifyOtp() {
+    const email = document.getElementById("kt-reg-email").value.trim();
+    const otp = document.getElementById("kt-reg-otp").value.trim();
+    const msg = document.getElementById("kt-otp-msg");
+    const btn = document.getElementById("kt-verify-btn");
+
+    btn.disabled = true;
+    msg.style.color = "#d4af37";
+    msg.textContent = "Verifying OTP...";
+
+    try {
+      const res = await fetch(KT_SCRIPT_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ action: "verify_otp", email, otp })
+      });
+      const data = await res.json();
+      if (data.status === "verified") {
+        msg.style.color = "#6ee7b7";
+        msg.textContent = "Verified! Thank you for registering.";
+        localStorage.setItem("kt_customer_verified", "1");
+        document.getElementById("kt-step-1").style.display = "none";
+        document.getElementById("kt-step-2").style.display = "none";
+        setTimeout(closeKtOtpModal, 2200);
+      } else {
+        msg.style.color = "#fca5a5";
+        msg.textContent = data.message;
+      }
+    } catch (e) {
+      msg.style.color = "#fca5a5";
+      msg.textContent = "Verification failed. Please try again.";
+    } finally {
+      btn.disabled = false;
+    }
+  }
+</script>
 <body>
 
 <header>

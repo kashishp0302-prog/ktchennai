@@ -1258,3 +1258,135 @@ footer {
     .whatsapp-float span { display: none; }
     .whatsapp-float { padding: 14px 16px; }
 }
+/* ===== KHUSHBOO TRADERS OTP MODAL ===== */
+.kt-otp-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 8, 6, 0.78);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 16px;
+}
+
+.kt-otp-overlay.active {
+    display: flex;
+}
+
+.kt-otp-card {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    background: linear-gradient(160deg, #1b1713 0%, #110e0b 100%);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 16px;
+    padding: 32px 26px 26px;
+    color: #f6efe4;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    text-align: center;
+}
+
+.kt-otp-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    background: transparent;
+    border: none;
+    color: #cbb894;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+
+.kt-otp-close:hover {
+    color: #f3d27a;
+}
+
+.kt-otp-eyebrow {
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #d4af37;
+    margin: 0 0 8px;
+}
+
+.kt-otp-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff8ec;
+    margin: 0 0 8px;
+}
+
+.kt-otp-sub {
+    font-size: 13.5px;
+    color: #c8bca8;
+    margin: 0 0 20px;
+    line-height: 1.5;
+}
+
+.kt-otp-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.28);
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    font-size: 16px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    outline: none;
+}
+
+.kt-otp-input:focus {
+    border-color: #d4af37;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.kt-otp-input::placeholder {
+    color: #9e917d;
+}
+
+.kt-otp-code {
+    text-align: center;
+    letter-spacing: 8px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.kt-otp-btn {
+    width: 100%;
+    min-height: 46px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #d4af37 0%, #b58927 100%);
+    color: #14100b;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.kt-otp-btn:hover {
+    opacity: 0.92;
+}
+
+.kt-otp-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.kt-otp-msg {
+    margin: 14px 0 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    min-height: 20px;
+}
