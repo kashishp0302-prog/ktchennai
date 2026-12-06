@@ -1390,3 +1390,41 @@ footer {
     font-weight: 600;
     min-height: 20px;
 }
+
+/* ===== CUSTOMER LOGIN NAVIGATION ===== */
+
+nav a.nav-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+    padding: 10px 22px !important;
+    border: 1.5px solid var(--gold);
+    border-radius: 999px;
+    color: var(--espresso) !important;
+    background: var(--gold-soft);
+    font-weight: 700;
+    font-size: 0.88rem;
+    letter-spacing: 0.04em;
+    transition: all 0.3s var(--ease);
+}
+
+nav a.nav-cta::after {
+    display: none;
+}
+
+nav a.nav-cta:hover {
+    background: var(--gold);
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+
+/* Mobile navigation */
+@media (max-width: 960px) {
+    nav a.nav-cta {
+        width: 100%;
+        justify-content: center;
+        margin-top: 8px;
+    }
+}
