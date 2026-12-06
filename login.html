@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Khushboo Traders customer login and registration">
+  <title>Customer Login | Khushboo Traders</title>
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Khushboo Traders logo" onerror="this.style.display='none'">
+      <span><strong>Khushboo Traders</strong><small>Spices • Dry Fruits • Nuts • Seeds</small></span>
+    </a>
+    <a class="back-link" href="index.html">Back to website</a>
+  </header>
+
+  <main class="auth-wrap">
+    <section class="auth-intro">
+      <p class="eyebrow">CUSTOMER PORTAL</p>
+      <h1>Welcome to Khushboo Traders</h1>
+      <p>Sign in to access your customer account, or create an account for wholesale and retail enquiries.</p>
+      <div class="trust-line">Serving customers with trust and quality</div>
+    </section>
+
+    <section class="auth-card">
+      <div class="tabs" role="tablist">
+        <button class="tab active" type="button" data-panel="signin">Sign In</button>
+        <button class="tab" type="button" data-panel="signup">Create Account</button>
+      </div>
+
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+
+      <section id="signin" class="panel active">
+        <h2>Customer sign in</h2>
+        <div class="field">
+          <label for="loginEmail">Email address</label>
+          <input id="loginEmail" type="email" autocomplete="email" required placeholder="you@example.com">
+        </div>
+        <div class="field" id="passwordField">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" autocomplete="current-password" placeholder="Enter your password">
+        </div>
+        <button id="passwordLogin" class="primary-btn" type="button">Sign in with password</button>
+        <div class="or"><span>OR</span></div>
+        <button id="sendLoginOtp" class="secondary-btn" type="button">Sign in with email OTP</button>
+        <div id="loginOtpBox" class="otp-box hidden">
+          <div class="field">
+            <label for="loginOtp">6-digit email OTP</label>
+            <input id="loginOtp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="Enter OTP">
+          </div>
+          <button id="verifyLoginOtp" class="primary-btn" type="button">Verify OTP and sign in</button>
+        </div>
+      </section>
+
+      <section id="signup" class="panel">
+        <h2>Create your account</h2>
+        <div class="field">
+          <label for="customerType">Customer type</label>
+          <select id="customerType">
+            <option value="B2C">B2C – Retail customer</option>
+            <option value="B2B">B2B – Wholesale / Business</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" autocomplete="name" maxlength="100" placeholder="Your full name">
+        </div>
+        <div class="field">
+          <label for="signupEmail">Email address</label>
+          <input id="signupEmail" type="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="mobile">Mobile number</label>
+          <input id="mobile" type="tel" autocomplete="tel" maxlength="15" placeholder="10-digit mobile number">
+        </div>
+        <div id="businessFields" class="hidden">
+          <div class="field">
+            <label for="business">Business name</label>
+            <input id="business" maxlength="120" placeholder="Your business name">
+          </div>
+          <div class="field">
+            <label for="gst">GSTIN</label>
+            <input id="gst" maxlength="15" autocapitalize="characters" placeholder="15-character GSTIN">
+          </div>
+        </div>
+        <div class="field">
+          <label for="signupPassword">Create password (minimum 10 characters)</label>
+          <input id="signupPassword" type="password" autocomplete="new-password" minlength="10" placeholder="Create a strong password">
+        </div>
+        <button id="sendSignupOtp" class="primary-btn" type="button">Send verification OTP</button>
+        <div id="signupOtpBox" class="otp-box hidden">
+          <p class="small-note">Enter the 6-digit code sent to your email. It expires in 10 minutes.</p>
+          <div class="field">
+            <label for="signupOtp">Email OTP</label>
+            <input id="signupOtp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="Enter OTP">
+          </div>
+          <button id="verifySignupOtp" class="primary-btn" type="button">Verify and create account</button>
+        </div>
+      </section>
+
+      <p class="legal-note">By continuing, you agree that Khushboo Traders may use these details to manage your customer account and enquiries.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Khushboo Traders · Every bite, a burst of flavour</footer>
+  <script src="js/auth-config.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Account | Khushboo Traders</title>
+  <link rel="stylesheet" href="css/auth.css">
+  <style>
+    .account-card{width:min(680px,92%);margin:60px auto;background:#fff;border:1px solid #eee3d7;border-radius:16px;padding:30px;box-shadow:0 14px 40px rgba(65,35,15,.08)}
+    .account-card h1{color:#650000}.profile-row{padding:13px 0;border-bottom:1px solid #eee;display:flex;gap:15px;justify-content:space-between}.profile-row span:first-child{color:#766d66}.logout{margin-top:24px;background:#760000;color:#fff;border:0;padding:13px 20px;border-radius:8px;font-weight:bold;cursor:pointer}
+    @media(max-width:500px){.profile-row{display:block}.profile-row strong{display:block;margin-top:5px}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="images/logo.png" alt="Khushboo Traders"><span><strong>Khushboo Traders</strong><small>Customer Account</small></span></a>
+    <a class="back-link" href="index.html">Website Home</a>
+  </header>
+  <main class="account-card">
+    <p class="eyebrow">MY ACCOUNT</p>
+    <h1 id="welcome">Welcome</h1>
+    <p>Your customer profile</p>
+    <div id="profile"></div>
+    <p id="status" class="small-note">Checking your session...</p>
+    <button id="logout" class="logout" type="button">Sign out</button>
+  </main>
+  <script src="js/auth-config.js"></script>
+  <script src="js/account.js"></script>
+</body>
+</html>
